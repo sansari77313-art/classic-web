@@ -1,25 +1,30 @@
 import type { Metadata } from "next";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
-import LoadingScreen from "@/components/LoadingScreen";
+import WhatsAppButton from "@/components/WhatsAppButton";
+import { business } from "@/data/business";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "TERRA | Biophilic Architecture",
+  title: "Classic Service Point | Home Appliance Repair in Indore",
   description:
-    "Regenerative timber architecture and living interior ecosystems for a healthier planet.",
+    "Home appliance repair in Indore for refrigerators, washing machines, air conditioners, LED TVs, and microwaves.",
+  applicationName: business.name,
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{ children: React.ReactNode }>) {
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
     <html lang="en">
-      <body className="min-h-screen bg-[#faf6f0] text-[#2e3230] antialiased">
-        <LoadingScreen />
+      <body>
+        <a className="skip-link" href="#main-content">Skip to content</a>
         <Header />
-        <main>{children}</main>
+        <main id="main-content">{children}</main>
         <Footer />
+        <WhatsAppButton />
       </body>
     </html>
   );
