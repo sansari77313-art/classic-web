@@ -37,3 +37,4 @@ export const services: {
     imageAlt: "Technician diagnosing a refrigerator at home",
   },
 ];
+
