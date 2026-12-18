@@ -7,13 +7,7 @@ export const services: {
   image: string;
   imageAlt: string;
 }[] = [
-  {
-    title: "LED TV repair",
-    description: "Diagnosis for picture, sound, power, and connectivity concerns.",
-    icon: "tv",
-    image: "/images/led-tv-repair.png",
-    imageAlt: "Technician inspecting an LED television at home",
-  },
+
   {
     title: "Washing machine repair",
     description: "Support for drainage, spin, vibration, and wash-cycle problems.",
